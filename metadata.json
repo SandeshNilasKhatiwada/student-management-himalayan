@@ -1,0 +1,8 @@
+{
+  "name": "Remix: EduPortal SMS",
+  "description": "A comprehensive Student Management System for educational administrators, featuring an intuitive system overview, student directory, course catalog, and financial transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
